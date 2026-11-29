@@ -23,63 +23,69 @@ function ServicesPage() {
     <>
       <Navbar />
 
-      <main className="services-page">
-        <Helmet>
-          <title>{metadata.title}</title>
-          <meta name="description" content={metadata.description} />
-          <meta name="viewport" content="width=device-width, initial-scale=1" />
-          <link
-            rel="canonical"
-            href={`${BASE_URL}/#${metadata.pageUrl}`}
-          />
+      <div className="services-page-wrapper">
+        <div className="section-container services-page">
+          <Helmet>
+            <title>{metadata.title}</title>
+            <meta name="description" content={metadata.description} />
+            <meta
+              name="viewport"
+              content="width=device-width, initial-scale=1"
+            />
+            <link
+              rel="canonical"
+              href={`${BASE_URL}/#${metadata.pageUrl}`}
+            />
 
-          <meta property="og:type" content={metadata.type} />
-          <meta property="og:title" content={metadata.title} />
-          <meta
-            property="og:description"
-            content={metadata.description}
-          />
-          <meta
-            property="og:image"
-            content={`${BASE_URL}/og-logo.png`}
-          />
-          <meta
-            property="og:image:alt"
-            content="Next Wave Dev Services"
-          />
-          <meta
-            property="og:url"
-            content={`${BASE_URL}/#${metadata.pageUrl}`}
-          />
-          <meta property="og:site_name" content="Next Wave Dev" />
+            <meta property="og:type" content={metadata.type} />
+            <meta property="og:title" content={metadata.title} />
+            <meta
+              property="og:description"
+              content={metadata.description}
+            />
+            <meta
+              property="og:image"
+              content={`${BASE_URL}/og-logo.png`}
+            />
+            <meta
+              property="og:image:alt"
+              content="Next Wave Dev Services"
+            />
+            <meta
+              property="og:url"
+              content={`${BASE_URL}/#${metadata.pageUrl}`}
+            />
+            <meta property="og:site_name" content="Next Wave Dev" />
 
-          <meta
-            name="twitter:card"
-            content="summary_large_image"
-          />
-          <meta
-            name="twitter:title"
-            content={metadata.title}
-          />
-          <meta
-            name="twitter:description"
-            content={metadata.description}
-          />
-          <meta
-            name="twitter:image"
-            content={`${BASE_URL}/og-logo.png`}
-          />
+            <meta
+              name="twitter:card"
+              content="summary_large_image"
+            />
+            <meta
+              name="twitter:title"
+              content={metadata.title}
+            />
+            <meta
+              name="twitter:description"
+              content={metadata.description}
+            />
+            <meta
+              name="twitter:image"
+              content={`${BASE_URL}/og-logo.png`}
+            />
 
-          <meta
-            name="keywords"
-            content="services, development, web design, mobile apps, AI integration"
-          />
-          <meta name="author" content="Next Wave Dev" />
-        </Helmet>
+            <meta
+              name="keywords"
+              content="services, development, web design, mobile apps, AI integration"
+            />
+            <meta name="author" content="Next Wave Dev" />
+          </Helmet>
 
-        <div className="services-container">
-          <header className="services-header">
-            <h1>Empowering the Next Wave of Digital Innovation</h1>
+          {/* HERO */}
+          <section className="services-page__hero">
+            <h1>
+              Empowering the Next Wave of Digital Innovation
+            </h1>
 
             <p>
               From vision to deployment, our developers build scalable,
@@ -89,42 +95,45 @@ function ServicesPage() {
             <Button to="/contact" variant="primary">
               Let’s Build Together
             </Button>
-          </header>
+          </section>
 
-          <section className="services-section">
+          {/* SERVICES */}
+          <section className="services-page__section">
             <h2>Our Services</h2>
 
             <div className="services-grid">
-              <article className="service-card">
-                <h3>Development &amp; Engineering</h3>
+              <div className="services-card">
+                <h3>Development & Engineering</h3>
 
                 <ul>
                   <li>
-                    <strong>Custom Web Development:</strong> High-performance,
-                    SEO-optimized websites and landing pages built to convert.
+                    <strong>Custom Web Development:</strong>{" "}
+                    High-performance, SEO-optimized websites and landing
+                    pages built to convert.
                   </li>
 
                   <li>
-                    <strong>Full-Stack Web Applications:</strong> Complex SaaS
-                    platforms, dashboards, and portals using modern reactive
-                    frameworks.
+                    <strong>Full-Stack Web Applications:</strong>{" "}
+                    Complex SaaS platforms, dashboards, and portals using
+                    modern reactive frameworks.
                   </li>
 
                   <li>
-                    <strong>Mobile App Development:</strong> Cross-platform
-                    iOS &amp; Android applications with a seamless native feel.
+                    <strong>Mobile App Development:</strong>{" "}
+                    Cross-platform iOS & Android applications with a
+                    seamless native feel.
                   </li>
 
                   <li>
-                    <strong>API Development &amp; Integration:</strong> Custom
-                    APIs and third-party integrations like Stripe, Salesforce,
-                    and HubSpot.
+                    <strong>API Development & Integration:</strong>{" "}
+                    Custom APIs and third-party integrations like Stripe,
+                    Salesforce, and HubSpot.
                   </li>
                 </ul>
-              </article>
+              </div>
 
-              <article className="service-card">
-                <h3>Modernization &amp; Optimization</h3>
+              <div className="services-card">
+                <h3>Modernization & Optimization</h3>
 
                 <ul>
                   <li>
@@ -134,53 +143,56 @@ function ServicesPage() {
                   </li>
 
                   <li>
-                    <strong>Performance Tuning &amp; Debugging:</strong> Expert
-                    error resolution, security patching, and performance
-                    optimization.
+                    <strong>Performance Tuning & Debugging:</strong>{" "}
+                    Expert error resolution, security patching, and
+                    performance optimization.
                   </li>
 
                   <li>
-                    <strong>UI/UX Design &amp; Prototyping:</strong>{" "}
+                    <strong>UI/UX Design & Prototyping:</strong>{" "}
                     Professional Figma designs and interactive prototypes
                     before development begins.
                   </li>
                 </ul>
-              </article>
+              </div>
 
-              <article className="service-card">
-                <h3>Intelligence &amp; Infrastructure</h3>
+              <div className="services-card">
+                <h3>Intelligence & Infrastructure</h3>
 
                 <ul>
                   <li>
-                    <strong>AI &amp; Machine Learning Integration:</strong>{" "}
-                    GPT-4, Claude, custom chatbots, and automated workflows.
+                    <strong>AI & Machine Learning Integration:</strong>{" "}
+                    GPT-4, Claude, custom chatbots, and automated
+                    workflows.
                   </li>
 
                   <li>
-                    <strong>Cloud &amp; DevOps:</strong> CI/CD pipelines,
+                    <strong>Cloud & DevOps:</strong> CI/CD pipelines,
                     infrastructure management, and 99.9% uptime deployment.
                   </li>
 
                   <li>
-                    <strong>QA &amp; Automated Testing:</strong> Robust
+                    <strong>QA & Automated Testing:</strong> Robust
                     Cypress and Playwright testing suites for reliability.
                   </li>
                 </ul>
-              </article>
+              </div>
             </div>
           </section>
 
-          <section className="services-section">
-            <h2>The Next Wave Tech Stack</h2>
+          {/* TECH STACK */}
+          <section className="services-page__section">
+            <div className="services-feature-card">
+              <h2>The Next Wave Tech Stack</h2>
 
-            <div className="tech-table-wrapper">
               <table className="services-tech-table">
                 <tbody>
                   <tr>
-                    <td>
-                      <FaLaptopCode className="tech-icon" />
+                    <td className="services-tech-table__title">
+                      <FaLaptopCode className="services-tech-icon" />
                       Frontend
                     </td>
+
                     <td>
                       React, Next.js, Astro, HTML5, CSS3, Tailwind CSS,
                       TypeScript
@@ -188,10 +200,11 @@ function ServicesPage() {
                   </tr>
 
                   <tr>
-                    <td>
-                      <FaServer className="tech-icon" />
+                    <td className="services-tech-table__title">
+                      <FaServer className="services-tech-icon" />
                       Backend
                     </td>
+
                     <td>
                       Node.js, NestJS, Python (FastAPI/Flask), Java
                       (Spring Boot)
@@ -199,50 +212,54 @@ function ServicesPage() {
                   </tr>
 
                   <tr>
-                    <td>
-                      <FaMobileAlt className="tech-icon" />
+                    <td className="services-tech-table__title">
+                      <FaMobileAlt className="services-tech-icon" />
                       Mobile
                     </td>
-                    <td>
-                      React Native, Flutter, Expo
-                    </td>
+
+                    <td>React Native, Flutter, Expo</td>
                   </tr>
 
                   <tr>
-                    <td>
-                      <FaDatabase className="tech-icon" />
+                    <td className="services-tech-table__title">
+                      <FaDatabase className="services-tech-icon" />
                       Database
                     </td>
+
                     <td>
                       PostgreSQL, MongoDB, Supabase, Redis, MySQL
                     </td>
                   </tr>
 
                   <tr>
-                    <td>
-                      <FaBrain className="tech-icon" />
-                      Data &amp; AI
+                    <td className="services-tech-table__title">
+                      <FaBrain className="services-tech-icon" />
+                      Data & AI
                     </td>
+
                     <td>
                       Pandas, Jupyter Lab, NumPy, OpenAI API, LangChain
                     </td>
                   </tr>
 
                   <tr>
-                    <td>
-                      <FaCloud className="tech-icon" />
+                    <td className="services-tech-table__title">
+                      <FaCloud className="services-tech-icon" />
                       Cloud / DevOps
                     </td>
+
                     <td>
-                      AWS, Azure, Google Cloud, Terraform, Docker, Kubernetes
+                      AWS, Azure, Google Cloud, Terraform, Docker,
+                      Kubernetes
                     </td>
                   </tr>
 
                   <tr>
-                    <td>
-                      <FaRocket className="tech-icon" />
+                    <td className="services-tech-table__title">
+                      <FaRocket className="services-tech-icon" />
                       Deployment
                     </td>
+
                     <td>
                       Netlify, Vercel, Railway, GitHub Actions
                     </td>
@@ -252,41 +269,48 @@ function ServicesPage() {
             </div>
           </section>
 
-          <section className="services-section">
-            <h2>Why Hire Next Wave Dev?</h2>
+          {/* WHY HIRE */}
+          <section className="services-page__section">
+            <div className="services-feature-card">
+              <h2>Why Hire Next Wave Dev?</h2>
 
-            <ul className="why-hire-list">
-              <li>
-                <strong>Built for Scale:</strong> We architect solutions that
-                grow with your user base.
-              </li>
+              <ul>
+                <li>
+                  <strong>Built for Scale:</strong> We architect
+                  solutions that grow with your user base.
+                </li>
 
-              <li>
-                <strong>Clean Code Standards:</strong> Secure, accessible,
-                and well-documented code following WCAG best practices.
-              </li>
+                <li>
+                  <strong>Clean Code Standards:</strong> Secure,
+                  accessible, and well-documented code following WCAG best
+                  practices.
+                </li>
 
-              <li>
-                <strong>Agile &amp; Adaptive:</strong> Rapid sprints with
-                transparent updates as your project evolves.
-              </li>
-            </ul>
+                <li>
+                  <strong>Agile & Adaptive:</strong> Rapid sprints with
+                  transparent updates as your project evolves.
+                </li>
+              </ul>
+            </div>
           </section>
 
-          <section className="services-cta">
-            <h2>Ready to Build the Future?</h2>
+          {/* CTA */}
+          <section className="services-page__section">
+            <div className="services-cta-card">
+              <h2>Ready to Build the Future?</h2>
 
-            <p>
-              Whether you have a fully scoped project or just a rough idea on
-              a napkin, our developers are ready to jump in.
-            </p>
+              <p>
+                Whether you have a fully scoped project or just a rough
+                idea on a napkin, our developers are ready to jump in.
+              </p>
 
-            <Button to="/contact" variant="primary">
-              Contact Us
-            </Button>
+              <Button to="/contact" variant="primary">
+                Contact Us
+              </Button>
+            </div>
           </section>
         </div>
-      </main>
+      </div>
 
       <Footer />
     </>
