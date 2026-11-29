@@ -10,7 +10,7 @@ import Section from '../components/Section'
 import TestimonialsSection from "../components/TestimonialsSection";
 import Button from "../components/Button";
 import { pageMetadata, BASE_URL } from "../utils/metadataConfig";
-
+import "./Main.css";
 
 
 const developerDatafiltered = developerData.developers.filter(
