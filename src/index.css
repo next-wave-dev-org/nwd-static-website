@@ -13,20 +13,90 @@ body {
 }
 
 :root {
+  /* General theme colors */
   --bg-color: white;
   --primary-blue: rgb(0, 77, 168);
   --primary-green: rgb(120, 190, 255);
   --secondary-green: rgb(220, 240, 255);
+
+  /* Standard page layout colors - Light Mode */
+  --page-bg: #bbd7fa;
+  --page-container-bg: #cfe3ff;
+  --content-bg: #ffffff;
+  --page-accent: #004da8;
+
+  /* Text and border colors */
+  --text-primary: #1f2937;
+  --text-secondary: #555555;
+  --border-color: #dddddd;
+
+  /* Existing theme variable compatibility */
+  --background: var(--page-bg);
+  --text: var(--text-primary);
+
+  --card-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
 }
 
 .dark {
-  --background: #363636;
-  --text: white;
+  /* Standard page layout colors - Dark Mode */
+  --page-bg: #202b38;
+  --page-container-bg: #303d4d;
+  --content-bg: #3b4858;
+  --page-accent: #8ab4d8;
+
+  /* Text and border colors */
+  --text-primary: #e6edf5;
+  --text-secondary: #c0c9d2;
+  --border-color: #46515c;
+
+  /* Existing theme variable compatibility */
+  --background: var(--page-bg);
+  --text: var(--text-primary);
+
+  --card-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
 }
 
 html.dark body {
   background-color: var(--background);
   color: var(--text);
+}
+
+/* ======================================================
+   STANDARD PAGE LAYOUT
+   Used by all pages except Home
+====================================================== */
+
+.page-wrapper {
+  width: 100%;
+  min-height: 0;
+  background-color: var(--page-bg);
+  padding: 2rem 1rem;
+  color: var(--text-primary);
+}
+
+.page-container {
+  width: 100%;
+  max-width: 1200px;
+  min-height: 600px;
+  margin: 2rem auto;
+  padding: 3rem;
+  background-color: var(--page-container-bg);
+  border-radius: 24px;
+  color: var(--text-primary);
+}
+
+/* Standard page layout - Mobile */
+@media (max-width: 800px) {
+  .page-wrapper {
+    padding: 1rem;
+  }
+
+  .page-container {
+    min-height: auto;
+    margin: 1rem auto;
+    padding: 2rem 1rem;
+    border-radius: 18px;
+  }
 }
 
 
@@ -1488,66 +1558,6 @@ h1, h2, h3 {
   }
 }
 
-
-/* DEVELOPERS GRID */
-.developers-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 30px;
-  padding: 0px;
-}
-
-/* CARD */
-.developer-card {
-  background: #e8f2ff;
-  border-radius: 20px;
-  padding: 24px;
-  text-align: center;
-  box-shadow: 0 8px 24px rgba(0,0,0,.08);
-  border: 1px solid rgba(255,255,255,.45);
-  transition: transform .25s ease, box-shadow .25s ease;
-}
-
-/* IMAGE */
-.developer-card__image {
-  width: 100%;
-  height: 220px;
-  object-fit: contain;
-  object-position: center;
-  border-radius: 12px;
-}
-
-/* TEXT */
-.developer-card__name {
-  margin-top: 10px;
-  font-size: 1.2rem;
-  font-weight: bold;
-}
-
-.developer-card__degree {
-  font-size: 0.9rem;
-  color: gray;
-}
-
-.developer-card__role {
-  font-size: 0.9rem;
-  margin-bottom: 10px;
-}
-
-/* LINKS */
-.developer-card__links {
-  display: flex;
-  justify-content: center;
-  gap: 10px;
-  margin-top: 10px;
-}
-
-/* MOBILE */
-@media (max-width: 768px) {
-  .developers-grid {
-    grid-template-columns: 1fr;
-  }
-}
 
 /* ======================================================
    MOBILE HERO SPACING FIX
