@@ -14,8 +14,7 @@ function GraduatesPage() {
       <Navbar />
 
       <main
-        className="page-wrapper"
-      >
+        className="page-wrapper">
          <div className="page-container graduates-page">
 
           <Helmet>
