@@ -476,7 +476,7 @@ navbar
 
 /* ======= Graduates & Companies section ======= */
 .graduates-companies-section {
-  background-color: var(--secondary-green);
+  background-color: var(--page-bg);
   padding: 5rem 5vw;
   max-width: 2200px;
   margin: 0 auto;
@@ -486,7 +486,7 @@ navbar
   font-weight: 700;
   text-align: center;
   margin-bottom: 1rem;
-  color: var(--primary-blue);
+  color: var(--page-accent);
 }
 .graduates-companies-section__text {
   max-width: 56rem;
@@ -494,7 +494,6 @@ navbar
   text-align: center;
   font-size: 1.15rem;
   line-height: 1.7;
-  color: #1f3d55;
 }
 .graduates-companies-section__tiles {
   display: flex;
@@ -506,7 +505,7 @@ navbar
 .graduates-companies-section__tile {
   flex: 1;
   max-width: 500px;
-  background-color: white;
+  background-color: var(--page-container-bg);
   border-radius: 12px;
   padding: 3rem 2rem;
   text-decoration: none;
@@ -534,12 +533,11 @@ navbar
 .graduates-companies-section__tile-heading {
   font-size: 2rem;
   font-weight: 700;
-  color: var(--primary-blue);
+  color: var(--page-accent);
   transition: color 0.3s ease;
 }
 .graduates-companies-section__tile-description {
   font-size: 1.1rem;
-  color: #333;
   line-height: 1.6;
   transition: color 0.3s ease;
 }
@@ -1059,7 +1057,7 @@ svg {
 
 /* Testimonials */
 .testimonials {
-  background-color: rgb(119, 172, 221);
+  background-color: var(--page-container-bg);
   padding: 4rem 1rem;
 }
 
