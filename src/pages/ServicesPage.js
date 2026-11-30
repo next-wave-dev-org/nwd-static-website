@@ -5,6 +5,7 @@ import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import Button from "../components/Button";
 import { pageMetadata, BASE_URL } from "../utils/metadataConfig";
+import "./ServicesPage.css";
 import {
   FaLaptopCode,
   FaServer,
@@ -23,8 +24,8 @@ function ServicesPage() {
     <>
       <Navbar />
 
-      <div className="services-page-wrapper">
-        <div className="section-container services-page">
+      <div className="page-wrapper">
+        <div className="page-container">
           <Helmet>
             <title>{metadata.title}</title>
             <meta name="description" content={metadata.description} />
@@ -91,7 +92,7 @@ function ServicesPage() {
               From vision to deployment, our developers build scalable,
               high-performance solutions your business deserves.
             </p>
-
+            
             <Button to="/contact" variant="primary">
               Let’s Build Together
             </Button>

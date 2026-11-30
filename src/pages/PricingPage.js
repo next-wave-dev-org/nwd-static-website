@@ -114,8 +114,8 @@ const PricingPage = () => {
 
       <Navbar />
 
-      <main className="pricing-page">
-        <div className="pricing-container">
+      <main className="page-wrapper">
+        <div className="page-container">
 
           {/* Hero Section */}
           <section className="pricing-hero">

@@ -5,8 +5,8 @@
 
 .pricing-page {
     min-height: 100vh;
-    background-color: #ffffff;
-    color: #1f2937;
+    background-color: var(--content-bg);
+    /* color: #1f2937; */
 }
 
 .pricing-container {
@@ -313,3 +313,4 @@
         padding: 20px;
     }
 }
+

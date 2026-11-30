@@ -1,251 +1,220 @@
+/* ======================================================
+   SERVICES PAGE REDESIGN
+====================================================== */
+
+.gain-list {
+  list-style: none;
+  padding: 0;
+}
+
+.gain-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.icon {
+  font-size: 18px;
+}
+
+/* ===== SERVICES PAGE SPACING ===== */
+
+/* Main services container */
 .services-page {
-    padding: 2rem 3vw;
+  background-color: #cfe3ff;
+  border-radius: 24px;
+  padding: 3rem 2rem 5rem;
+  margin-top: 2rem;
+  margin-bottom: 3rem;
+  position: relative;
 }
 
-.services-container {
-    max-width: 1200px;
-    margin: 0 auto;
+/* Hero Section */
+.services-page__hero {
+  text-align: center;
+  margin-bottom: 5rem;
 }
 
-/* Header */
-
-.services-header {
-    margin-bottom: 4rem;
+.services-page__hero h1 {
+  font-size: 3rem;
+  line-height: 1.15;
+  margin-bottom: 1.5rem;
+  color: var(--primary-black);
 }
 
-.services-header h1 {
-    color: #004da8;
-    font-size: 3rem;
-    font-weight: 700;
-    margin-bottom: 1rem;
+.services-page__hero p {
+  max-width: 800px;
+  margin: 0 auto 2rem auto;
+  font-size: 1.15rem;
+  line-height: 1.8;
 }
 
-.services-header p {
-    font-size: 1.1rem;
-    margin-bottom: 1.5rem;
-    color: #4b5563;
-    line-height: 1.7;
+/* Shared Section Spacing */
+.services-page__section {
+  margin-bottom: 4rem;
 }
 
-/* Section headings */
-
-.services-section {
-    margin-bottom: 4rem;
-}
-
-.services-section h2,
-.services-cta h2 {
-    color: #1f2937;
-    font-size: 2rem;
-    font-weight: 700;
-    margin-bottom: 1.5rem;
-}
-
-/* Service cards */
-
+/* Services Grid */
 .services-grid {
-    display: grid;
-    grid-template-columns: repeat(
-        auto-fit,
-        minmax(250px, 1fr)
-    );
-    gap: 30px;
-    margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 2rem;
 }
 
-.service-card {
-    padding: 2rem;
-    background: #f8f9fa;
-    border-left: 6px solid #004da8;
-    border-radius: 12px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+/* Universal Card Styling */
+.services-card,
+.services-feature-card,
+.services-cta-card {
+  background-color: var(--content-bg);
+  border-radius: 20px;
+  padding: 2.25rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(6px);
 }
 
-.service-card h3 {
-    color: #1f2937;
-    font-size: 1.35rem;
-    margin-bottom: 1rem;
+/* Service Cards */
+.services-card h3 {
+  margin-bottom: 1rem;
+  color: var(--page-accent);
 }
 
-.service-card ul {
-    padding-left: 1.25rem;
-    margin: 0;
+.services-card ul {
+  padding-left: 1.2rem;
+  line-height: 1.9;
 }
 
-.service-card li {
-    margin-bottom: 0.75rem;
-    line-height: 1.6;
-    color: #4b5563;
+/* Feature Cards */
+.services-feature-card h2,
+.services-cta-card h2 {
+  margin-bottom: 1.5rem;
+  color: var(--page-accent);
 }
 
-.service-card li:last-child {
-    margin-bottom: 0;
-}
-
-.service-card strong {
-    color: #1f2937;
-}
-
-/* Tech stack */
-
-.tech-table-wrapper {
-    width: 100%;
-    overflow-x: auto;
-}
-
+/* Tech Stack Table */
 .services-tech-table {
-    width: 100%;
-    border-collapse: collapse;
-    margin-bottom: 60px;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.services-tech-table tr:not(:last-child) {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
 }
 
 .services-tech-table td {
-    padding: 1rem;
-    border-bottom: 1px solid #e5e7eb;
-    color: #4b5563;
-    line-height: 1.5;
+  padding: 1rem 0.5rem;
+  vertical-align: top;
+  line-height: 1.7;
 }
 
-.services-tech-table td:first-child {
-    width: 200px;
-    font-weight: 700;
-    color: #1f2937;
-    white-space: nowrap;
+.services-tech-table__title {
+  font-weight: 700;
+  width: 220px;
+  white-space: nowrap;
 }
 
-.tech-icon {
-    margin-right: 8px;
-    vertical-align: middle;
-    color: #004da8;
+.services-tech-icon {
+  margin-right: 10px;
+  vertical-align: middle;
 }
 
-/* Why hire */
-
-.why-hire-list {
-    padding-left: 1.25rem;
-    margin-bottom: 60px;
+/* CTA Card */
+.services-cta-card {
+  text-align: center;
+  padding: 3rem 2rem;
 }
 
-.why-hire-list li {
-    margin-bottom: 0.75rem;
-    line-height: 1.6;
-    color: #4b5563;
+.services-cta-card p {
+  max-width: 700px;
+  margin: 0 auto 2rem auto;
+  line-height: 1.8;
 }
 
-.why-hire-list strong {
-    color: #1f2937;
+/* Lists */
+.services-page ul {
+  line-height: 1.9;
 }
 
-/* Final CTA */
-
-.services-cta {
-    margin-bottom: 4rem;
+.services-page li {
+  margin-bottom: 0.65rem;
 }
 
-.services-cta p {
-    color: #4b5563;
+/* ======================================================
+   SERVICES MOBILE RESPONSIVE
+====================================================== */
+
+@media (max-width: 800px) {
+  .services-page-wrapper {
+    padding: 1rem 0;
+  }
+
+  .services-page {
+    padding: 2rem 1rem 4rem;
+    border-radius: 18px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .services-page__hero {
+    margin-bottom: 3rem;
+  }
+
+  .services-page__hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .services-page__hero p {
+    font-size: 1rem;
+  }
+
+  .services-page__section {
+    margin-bottom: 2.5rem;
+  }
+
+  .services-card,
+  .services-feature-card,
+  .services-cta-card {
+    padding: 1.5rem;
+    border-radius: 16px;
+  }
+
+  .services-tech-table td {
+    display: block;
+    width: 100%;
+    padding: 0.75rem 0;
+  }
+
+  .services-tech-table__title {
+    width: 100%;
+    padding-bottom: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .services-page__hero h1 {
+    font-size: 1.9rem;
+  }
+
+  .services-page__hero p {
     line-height: 1.7;
-    margin-bottom: 1.5rem;
+  }
+
+  .services-card,
+  .services-feature-card,
+  .services-cta-card {
+    padding: 1.25rem;
+  }
 }
 
-/* Dark mode */
+/* Mobile tuning to match other pages */
+@media (max-width: 800px) {
+  .services-page {
+    padding-top: 2rem;
+  }
 
-.dark .services-page {
-    color: white;
-}
-
-.dark .services-header h1 {
-    color: #60a5fa;
-}
-
-.dark .services-header p {
-    color: #d1d5db;
-}
-
-.dark .services-section h2,
-.dark .services-cta h2 {
-    color: white;
-}
-
-/* Dark service cards */
-
-.dark .service-card {
-    background: #1f2937;
-    border-left-color: #60a5fa;
-}
-
-.dark .service-card h3 {
-    color: white;
-}
-
-.dark .service-card li {
-    color: #d1d5db;
-}
-
-.dark .service-card strong {
-    color: white;
-}
-
-/* Dark tech table */
-
-.dark .services-tech-table td {
-    color: #d1d5db;
-    border-bottom-color: #374151;
-}
-
-.dark .services-tech-table td:first-child {
-    color: white;
-}
-
-.dark .tech-icon {
-    color: #60a5fa;
-}
-
-/* Dark why-hire section */
-
-.dark .why-hire-list li {
-    color: #d1d5db;
-}
-
-.dark .why-hire-list strong {
-    color: white;
-}
-
-/* Dark CTA */
-
-.dark .services-cta p {
-    color: #d1d5db;
-}
-
-/* Mobile */
-
-@media (max-width: 768px) {
-    .services-page {
-        padding: 1.5rem 5vw;
-    }
-
-    .services-header h1 {
-        font-size: 2.25rem;
-    }
-
-    .services-header p {
-        font-size: 1rem;
-    }
-
-    .services-section h2,
-    .services-cta h2 {
-        font-size: 1.75rem;
-    }
-
-    .service-card {
-        padding: 1.5rem;
-    }
-
-    .services-tech-table td {
-        padding: 0.75rem;
-    }
-
-    .services-tech-table td:first-child {
-        width: auto;
-    }
+  .services-page h2 {
+    margin-top: 2rem;
+  }
 }

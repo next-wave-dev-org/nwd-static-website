@@ -16,8 +16,8 @@ function CompaniesPage() {
     <>
       <Navbar />
 
-<div className="services-page-wrapper">
-  <div className="section-container services-page">
+<div className="page-wrapper">
+  <div className="page-container">
             <Helmet>
               {/* Primary Meta Tags */}
               <title>{metadata.title}</title>
@@ -100,7 +100,6 @@ function CompaniesPage() {
                 fontSize: "3rem",
                 lineHeight: "1.15",
                 marginBottom: "2rem",
-                color: "var(--primary-black)",
               }}
             >
               Secure Your Future Talent Pipeline
@@ -140,7 +139,7 @@ function CompaniesPage() {
                 style={{
                   marginTop: 0,
                   marginBottom: "1.5rem",
-                  color: "var(--primary-blue)",
+                  color: "var(--page-accent)",
                 }}
               >
                 Get Project Momentum & Identify Future Hires
@@ -169,7 +168,7 @@ function CompaniesPage() {
                 style={{
                   marginTop: 0,
                   marginBottom: "1.5rem",
-                  color: "var(--primary-blue)",
+                  color: "var(--page-accent)",
                 }}
               >
                 The Next Wave Advantage
@@ -229,7 +228,7 @@ function CompaniesPage() {
                     <h3
                       style={{
                         margin: "0 0 12px",
-                        color: "var(--primary-blue)",
+                        color: "var(--page-accent)",
                         fontSize: "1.5rem",
                       }}
                     >
@@ -240,7 +239,6 @@ function CompaniesPage() {
                       style={{
                         marginBottom: items ? "20px" : 0,
                         lineHeight: "1.7",
-                        color: "#444",
                       }}
                     >
                       {description}
@@ -278,7 +276,7 @@ function CompaniesPage() {
                 style={{
                   marginTop: 0,
                   marginBottom: "1.5rem",
-                  color: "var(--primary-blue)",
+                  color: "var(--page-accent)",
                 }}
               >
                 A Simple, Structured Partnership
@@ -341,7 +339,7 @@ function CompaniesPage() {
                     <h3
                       style={{
                         margin: "0 0 12px",
-                        color: "var(--primary-blue)",
+                        color: "var(--page-accent)",
                         fontSize: "1.5rem",
                       }}
                     >
@@ -382,7 +380,7 @@ function CompaniesPage() {
                 style={{
                   marginTop: 0,
                   marginBottom: "1.5rem",
-                  color: "var(--primary-blue)",
+                  color: "var(--page-accent)",
                 }}
               >
                 Invest in Development, Not Just Hiring
@@ -420,7 +418,7 @@ function CompaniesPage() {
   );
 }            
 const sectionCardStyle = {
-  backgroundColor: "#e8f2ff",
+  backgroundColor: "var(--content-bg)",
   borderRadius: "20px",
   padding: "2.25rem",
   marginBottom: "2.5rem",
@@ -430,7 +428,7 @@ const sectionCardStyle = {
 };
 
 const featureCardStyle = {
-  backgroundColor: "#e8f2ff",
+  backgroundColor: "var(--feature-card-bg)",
   borderRadius: "20px",
   padding: "2rem",
   boxShadow: "0 8px 24px rgba(0, 0, 0, 0.08)",
