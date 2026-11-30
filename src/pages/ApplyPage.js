@@ -41,27 +41,13 @@ const ApplyPage = () => {
       </Helmet>
       <Navbar />
 
-<div
-  style={{
-    backgroundColor: "#bbd7fa",
-    minHeight: "100vh",
-    padding: "2rem 1.5rem 4rem",
-  }}
->
-  <div
-    style={{
-      maxWidth: "1200px",
-      margin: "0 auto",
-      backgroundColor: "#cfe3ff",
-      borderRadius: "24px",
-      padding: "3rem",
-      boxShadow: "0 8px 24px rgba(0,0,0,.08)",
-    }}
-  >
+<main
+  className="page-wrapper">
+  
+  <div className="page-container graduates-page">
     <h1
       style={{
         textAlign: "center",
-        color: "#000000",
         fontSize: "3rem",
         marginBottom: "1rem",
       }}
@@ -72,7 +58,6 @@ const ApplyPage = () => {
     <p
       style={{
         textAlign: "center",
-        color: "#374151",
         marginBottom: "2rem",
         fontSize: "1.05rem",
       }}
@@ -102,7 +87,7 @@ const ApplyPage = () => {
       </iframe>
     </div>
   </div>
-</div>
+</main>
 
       <Footer />
     </>
