@@ -53,8 +53,8 @@ function About() {
               borderRadius: "24px",
             }}
           > */}
-        <div className="page-wrapper">
-        <main className="page-container">
+        <main className="page-wrapper">
+        <div className="page-container">
         <h1
           style={{
             fontSize: "3rem",
@@ -178,8 +178,8 @@ function About() {
             dedicated accelerator for the next generation of tech leaders.
           </p>
         </section>
-      </main>
       </div>
+      </main>
       {/* <img
         src={NWD_about_photo}
         alt="Picture of NWD"

@@ -22,7 +22,7 @@
 
 /* Main services container */
 .services-page {
-  background-color: #cfe3ff;
+  /* background-color: #cfe3ff; */
   border-radius: 24px;
   padding: 3rem 2rem 5rem;
   margin-top: 2rem;
@@ -54,6 +54,7 @@
 .services-page__section {
   margin-bottom: 4rem;
 }
+
 
 /* Services Grid */
 .services-grid {
@@ -141,6 +142,14 @@
   margin-bottom: 0.65rem;
 }
 
+.services-feature-card ul {
+  padding-left: 1.2rem;
+}
+
+.services-feature-card li:last-child {
+  margin-bottom: 0;
+}
+
 /* ======================================================
    SERVICES MOBILE RESPONSIVE
 ====================================================== */
@@ -166,7 +175,10 @@
   }
 
   .services-page__hero p {
-    font-size: 1rem;
+    max-width: 800px;
+    margin: 0 auto 2rem auto;
+    font-size: 1.15rem;
+    line-height: 1.8;
   }
 
   .services-page__section {

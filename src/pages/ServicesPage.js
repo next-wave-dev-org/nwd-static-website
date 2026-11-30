@@ -15,7 +15,6 @@ import {
   FaMobileAlt,
   FaRocket,
 } from "react-icons/fa";
-import "./ServicesPage.css";
 
 function ServicesPage() {
   const metadata = pageMetadata.services;
@@ -24,7 +23,7 @@ function ServicesPage() {
     <>
       <Navbar />
 
-      <div className="page-wrapper">
+      <main className="page-wrapper">
         <div className="page-container">
           <Helmet>
             <title>{metadata.title}</title>
@@ -311,7 +310,7 @@ function ServicesPage() {
             </div>
           </section>
         </div>
-      </div>
+      </main>
 
       <Footer />
     </>

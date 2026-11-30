@@ -46,7 +46,7 @@ function Contact() {
             paddingBottom: "2rem",
           }}
         > */}
-        <div className="page-wrapper">
+        <main className="page-wrapper">
           {/* <div
             style={{
               backgroundColor: "#cfe3ff",
@@ -94,7 +94,7 @@ function Contact() {
           </div>
         </div>
         
-      </div>
+      </main>
       <Footer />
     </>
   );

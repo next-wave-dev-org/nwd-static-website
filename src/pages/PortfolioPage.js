@@ -188,7 +188,7 @@ const PortfolioPage = () => {
 
       <Navbar />
 
-      <div
+      <main
         // style={{
         //   backgroundColor: "#bbd7fa",
         //   minHeight: "100vh",
@@ -249,7 +249,7 @@ const PortfolioPage = () => {
             ))}
           </div>
         </div>
-      </div>
+      </main>
 
       <Footer />
     </>

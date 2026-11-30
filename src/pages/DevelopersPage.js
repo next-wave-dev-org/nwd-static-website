@@ -47,7 +47,7 @@ const DevelopersPage = () => {
 
       <Navbar />
 
-      <div
+      <main
         // style={{
         //   backgroundColor: "#bbd7fa",
         //   minHeight: "calc(100vh - 95px)",
@@ -81,7 +81,7 @@ const DevelopersPage = () => {
             ))}
           </div>
         </div>
-      </div>
+      </main>
 
       <Footer />
     </div>

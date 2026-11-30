@@ -16,7 +16,7 @@ function CompaniesPage() {
     <>
       <Navbar />
 
-<div className="page-wrapper">
+<main className="page-wrapper">
   <div className="page-container">
             <Helmet>
               {/* Primary Meta Tags */}
@@ -411,7 +411,7 @@ function CompaniesPage() {
           </div>
 
         <TestimonialsSection type="companies" />
-      </div>
+      </main>
 
       <Footer />
     </>
