@@ -152,7 +152,7 @@ function Main() {
       </div>
 
 
-      <TestimonialsSection />
+      <TestimonialsSection classname="testimonials-section"/>
       <div className="contact-div">
         <div className="contact-div__contact-wrapper">
           <FormComponent />

@@ -481,7 +481,7 @@ navbar
 .graduates-companies-section {
   min-height: 40vh;
   background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
-    url("images/graduate-companies.jpeg");;
+    url("images/graduate-companies-bg.jpeg");;
   padding: 5rem 5vw;
   max-width: 2200px;
   margin: 0 auto;
@@ -1070,8 +1070,14 @@ svg {
 
 /* Testimonials */
 .testimonials {
-  background-color: var(--page-container-bg);
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+    url("images/testimonials_bg.png");
   padding: 4rem 1rem;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
 }
 
 .testimonials h2 {
