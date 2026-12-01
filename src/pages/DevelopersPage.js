@@ -6,7 +6,7 @@ import Developer from "../components/Developer";
 import data from "../developers.json";
 import { Helmet } from "react-helmet";
 import { pageMetadata, BASE_URL } from "../utils/metadataConfig";
-
+import "./DevelopersPage.css";
 const developers = data.developers;
 
 const DevelopersPage = () => {

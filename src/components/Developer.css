@@ -1,10 +1,4 @@
-/* DEVELOPERS GRID */
-.developers-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 30px;
-  padding: 0px;
-}
+
 
 /* CARD */
 .developer-card {
@@ -15,6 +9,8 @@
   box-shadow: var(--card-shadow);
   border: 1px solid var(--border-color);
   transition: transform .25s ease, box-shadow .25s ease;
+  box-sizing: border-box;
+  flex: 0 0 calc((100% - 60px) / 3);
 }
 
 /* IMAGE */
