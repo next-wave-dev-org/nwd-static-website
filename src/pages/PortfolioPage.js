@@ -9,7 +9,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faGithub } from "@fortawesome/free-brands-svg-icons";
 import { faLink } from "@fortawesome/free-solid-svg-icons";
 import { pageMetadata, BASE_URL } from "../utils/metadataConfig";
-
+import nwdCentralHubScreenshot from "../images/projects/nwd/nwd-central-hub.webp";
 import page1 from "../images/projects/pelletier/pelletier.png";
 import page2 from "../images/projects/nsc_portfolio/homepage.png";
 import nwdScreenshot from "../images/projects/nwd/nwd_home.png";
@@ -40,6 +40,24 @@ const projects = [
       },
     ],
   },
+   {
+    title: 'NWD Central Hub Prototype',
+    company: 'Next Wave Dev',
+    status: 'In Development',
+    socialMedia: [
+      {
+        icon: faGithub,
+        link: 'https://github.com/next-wave-dev-org/nwd-central-hub-prototype'
+      },
+      {
+        icon: faLink,
+        link: 'https://nwd-central-hub-prototype.vercel.app'
+      },
+    ],
+    description: "Unified platform designed by Next Wave Dev to streamline how contractors, clients, and administrators collaborate on real technical projects.",
+    screenshot: nwdCentralHubScreenshot
+  },
+  
 /*
   {
     title: "Construction and Renovation Site",
