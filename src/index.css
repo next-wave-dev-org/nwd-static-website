@@ -479,17 +479,26 @@ navbar
 
 /* ======= Graduates & Companies section ======= */
 .graduates-companies-section {
-  background-color: var(--page-bg);
+  min-height: 40vh;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+    url("images/graduate-companies.jpeg");;
   padding: 5rem 5vw;
   max-width: 2200px;
   margin: 0 auto;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
 }
+
 .graduates-companies-section__title {
   font-size: 3rem;
   font-weight: 700;
   text-align: center;
   margin-bottom: 1rem;
-  color: var(--page-accent);
+  color: white;
 }
 .graduates-companies-section__text {
   max-width: 56rem;
@@ -497,6 +506,7 @@ navbar
   text-align: center;
   font-size: 1.15rem;
   line-height: 1.7;
+  color: white;
 }
 .graduates-companies-section__tiles {
   display: flex;
