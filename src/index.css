@@ -246,7 +246,7 @@ navbar
 /* ======= projects preview ======= */
 .portfolio-div {
   height: 70vh;
-  background-color: var(--bg-color);
+  background-color:  var(--page-bg);
   background: linear-gradient(90deg,
       rgba(55, 55, 55, 0) 0%,
       rgba(120, 190, 255, 0) 18%,
@@ -274,7 +274,7 @@ navbar
 .portfolio-div__flexcol__link {
   font-size: 1.5rem;
   font-weight: 600;
-  color: #000;
+  color: var(--text-primary);
 }
 
 .portfolio-div__examples {
