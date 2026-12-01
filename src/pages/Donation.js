@@ -35,15 +35,9 @@ function Donation() {
               <meta name="author" content="Next Wave Dev" />
           </Helmet>
           <Navbar />
-            <div style={{ minHeight: "calc(100vh - 95px)" }}>
+            <div className="page-wrapper">
               <div
-                style={{
-                  marginTop: 0,
-                  marginBottom: 0,
-                  marginLeft: 0,
-                  marginRight: 0,
-                  height: "100%",
-                }}
+                className="page-container"
               >
                 <div
                   style={{
