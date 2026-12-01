@@ -10,7 +10,7 @@ import Section from '../components/Section'
 import TestimonialsSection from "../components/TestimonialsSection";
 import Button from "../components/Button";
 import { pageMetadata, BASE_URL } from "../utils/metadataConfig";
-
+import "./Main.css";
 
 
 const developerDatafiltered = developerData.developers.filter(
@@ -125,7 +125,7 @@ function Main() {
     
         </div> 
       </div>
-    <Section>  
+
       <div className="graduates-companies-section">
         <h2 className="graduates-companies-section__title">Hire Us</h2>
         <p className="graduates-companies-section__text">
@@ -151,7 +151,6 @@ function Main() {
         </div>
       </div>
 
-      </Section>
 
       <TestimonialsSection />
       <div className="contact-div">

@@ -1,0 +1,242 @@
+
+/* ======================================================
+   PRICING PAGE
+   Uses shared global page and theme variables
+====================================================== */
+
+/* Hero Section */
+.pricing-page .pricing-hero {
+  text-align: center;
+  margin-bottom: 5rem;
+}
+
+.pricing-page .pricing-heading {
+  color: var(--text-primary);
+  line-height: 1.3;
+}
+
+.pricing-page .pricing-hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.pricing-page .pricing-text {
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin: 0 0 1.25rem;
+}
+
+.pricing-page .pricing-hero p {
+  max-width: 850px;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 1.1rem;
+}
+
+/* Shared Section Spacing */
+.pricing-page .pricing-section {
+  margin-bottom: 4rem;
+}
+
+.pricing-page .pricing-section > h2 {
+  margin-bottom: 1.5rem;
+}
+
+/* Service Packages */
+.pricing-page .package-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+  align-items: stretch;
+}
+
+.pricing-page .pricing-card {
+  padding: 1.5rem;
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  background-color: var(--content-bg);
+  color: var(--text-primary);
+  box-shadow: var(--card-shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pricing-page .pricing-card:hover {
+  transform: translateY(-4px);
+}
+
+.pricing-page .pricing-card-title {
+  color: var(--page-accent);
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  line-height: 1.4;
+}
+
+.pricing-page .pricing-card .pricing-text {
+  margin-bottom: 0;
+}
+
+/* Custom Quote Calculator */
+.pricing-page .calculator-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  align-items: stretch;
+}
+
+.pricing-page .calculator-options,
+.pricing-page .calculator-summary {
+  padding: 1.5rem;
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  background-color: var(--content-bg);
+  color: var(--text-primary);
+  box-shadow: var(--card-shadow);
+  box-sizing: border-box;
+}
+
+.pricing-page .calculator-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.pricing-page .calculator-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border-radius: 8px;
+  color: var(--text-primary);
+  cursor: pointer;
+  line-height: 1.5;
+  transition: background-color 0.2s ease;
+}
+
+.pricing-page .calculator-option:hover {
+  background-color: var(--page-container-bg);
+}
+
+.pricing-page .calculator-option input {
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  flex-shrink: 0;
+  accent-color: var(--page-accent);
+  cursor: pointer;
+}
+
+.pricing-page .calculator-summary {
+  display: flex;
+  flex-direction: column;
+}
+
+.pricing-page .calculator-summary h3 {
+  margin-bottom: 1rem;
+}
+
+.pricing-page .calculator-summary .pricing-text {
+  flex: 1;
+}
+
+/* Pricing Button */
+.pricing-page .pricing-cta {
+  display: inline-block;
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0.875rem 1.25rem;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--page-accent);
+  color: var(--page-bg);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.pricing-page .pricing-cta:hover {
+  opacity: 0.85;
+}
+
+.pricing-page .pricing-cta:focus-visible {
+  outline: 3px solid var(--page-accent);
+  outline-offset: 3px;
+}
+
+/* Why Our Prices Are Lower */
+.pricing-page .pricing-why {
+  max-width: 1000px;
+}
+
+.pricing-page .pricing-why p {
+  line-height: 1.8;
+}
+
+/* Contact Form */
+.pricing-page .pricing-contact-form {
+  max-width: 1000px;
+  margin: 3rem auto;
+  padding: 2.5rem;
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  background-color: var(--content-bg);
+  color: var(--text-primary);
+  box-shadow: var(--card-shadow);
+  box-sizing: border-box;
+}
+
+.pricing-page .pricing-contact-form h2 {
+  color: var(--text-primary);
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+/* ======================================================
+   RESPONSIVE DESIGN
+====================================================== */
+
+@media (max-width: 900px) {
+  .pricing-page .calculator-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 800px) {
+  .pricing-page .pricing-hero {
+    margin-bottom: 3rem;
+  }
+
+  .pricing-page .pricing-hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .pricing-page .pricing-section {
+    margin-bottom: 2.5rem;
+  }
+
+  .pricing-page .package-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pricing-page .pricing-contact-form {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .pricing-page .pricing-hero h1 {
+    font-size: 1.9rem;
+  }
+
+  .pricing-page .pricing-card,
+  .pricing-page .calculator-options,
+  .pricing-page .calculator-summary {
+    padding: 1.25rem;
+  }
+
+  .pricing-page .pricing-contact-form {
+    padding: 1.25rem;
+  }
+}

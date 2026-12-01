@@ -38,7 +38,7 @@ function About() {
 
       <Navbar />
 
-      <div
+      {/* <div
           style={{
             backgroundColor: "#bbd7fa",
             padding: "2rem 0",
@@ -52,13 +52,14 @@ function About() {
               backgroundColor: "#cfe3ff",
               borderRadius: "24px",
             }}
-          >
+          > */}
+        <main className="page-wrapper">
+        <div className="page-container">
         <h1
           style={{
             fontSize: "3rem",
             fontWeight: "700",
             marginBottom: "2rem",
-            color: "#000000",
           }}
         >
           About Next Wave Dev
@@ -73,7 +74,6 @@ function About() {
             style={{
               fontSize: "1rem",
               marginBottom: "1rem",
-              color: "#1f2937",
             }}
           >
             At Next Wave Dev, our core purpose is to solve the classic conundrum
@@ -97,7 +97,6 @@ function About() {
             style={{
               fontSize: "1rem",
               marginBottom: "0.5rem",
-              color: "gray-600",
             }}
           >
             You’ve put in the work, earned the degree, and mastered the theory.
@@ -134,7 +133,6 @@ function About() {
             style={{
               fontSize: "1rem",
               marginBottom: "0.5rem",
-              color: "gray-600",
             }}
           >
             Tap into a pool of fresh, enthusiastic, and academically current
@@ -172,7 +170,6 @@ function About() {
             style={{
               fontSize: "1rem",
               marginBottom: "1rem",
-              color: "gray-600",
             }}
           >
             We envision a tech ecosystem where the path from graduation to a
@@ -181,9 +178,9 @@ function About() {
             dedicated accelerator for the next generation of tech leaders.
           </p>
         </section>
-      </main>
       </div>
-      <img
+      </main>
+      {/* <img
         src={NWD_about_photo}
         alt="Picture of NWD"
         className="about-page-image"
@@ -192,7 +189,7 @@ function About() {
           display: "block",
           height: "auto",
         }}
-      />
+      /> */}
 
       <Footer />
     </>
@@ -202,8 +199,8 @@ function About() {
 const sectionStyle = {
   padding: "2rem",
   marginBottom: "2rem",
-  backgroundColor: "#e8f2ff",
-  borderLeft: "6px solid #004da8",
+  backgroundColor: "var(--content-bg)",
+  borderLeft: "6px solid var(--page-accent)",
   borderRadius: "20px",
   boxShadow: "0 8px 24px rgba(0,0,0,.08)",
 };
@@ -211,14 +208,13 @@ const sectionHeadingStyle = {
   fontSize: "2rem",
   fontWeight: "700",
   marginBottom: "1rem",
-  color: "#1f2937",
   display: "flex",
   alignItems: "center",
   gap: "0.5rem",
 };
 const iconProps = {
   size: 28,
-  color: "#004da8",
+  color: "var(--page-accent)",
   strokeWidth: 1.75,
 };
 
