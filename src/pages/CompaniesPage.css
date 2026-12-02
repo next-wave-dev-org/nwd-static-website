@@ -11,9 +11,7 @@
 /* COMPANIES FEATURE TILE GRID */
 .companies-feature-grid {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: stretch;
+  flex-direction: column;
   gap: 30px;
 }
 
