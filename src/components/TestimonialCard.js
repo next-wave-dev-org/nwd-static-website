@@ -1,4 +1,5 @@
 import React from "react";
+import "./TestimonialCard.css";
 
 function TestimonialCard({ name, role, company, rating, quote }) {
   return (

@@ -1,0 +1,27 @@
+.companies-page {
+  --feature-card-bg: #f1f3f5;
+}
+
+.dark .companies-page {
+  --feature-card-bg: #343b44;
+}
+
+.companies-section-card {
+  backgroundColor: var(--content-bg);
+  borderRadius: 20px;
+  padding: 2.25rem;
+  marginBottom: 2.5rem;
+  boxShadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(255,255,255,0.45);
+  backdropFilter: blur(6px);
+}
+
+.companies-feature-card {
+  backgroundColor: var(--feature-card-bg);
+  borderRadius: 20px;
+  padding: 2rem;
+  boxShadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(255,255,255,0.45);
+  transition: transform .2s ease, box-shadow .2s ease;
+  height: 100%;
+}
