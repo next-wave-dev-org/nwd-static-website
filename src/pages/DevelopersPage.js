@@ -6,7 +6,7 @@ import Developer from "../components/Developer";
 import data from "../developers.json";
 import { Helmet } from "react-helmet";
 import { pageMetadata, BASE_URL } from "../utils/metadataConfig";
-
+import "./DevelopersPage.css";
 const developers = data.developers;
 
 const DevelopersPage = () => {
@@ -47,26 +47,27 @@ const DevelopersPage = () => {
 
       <Navbar />
 
-      <div
-        style={{
-          backgroundColor: "#bbd7fa",
-          minHeight: "calc(100vh - 95px)",
-          padding: "2rem 0",
-        }}
+      <main
+        // style={{
+        //   backgroundColor: "#bbd7fa",
+        //   minHeight: "calc(100vh - 95px)",
+        //   padding: "2rem 0",
+        // }}
+        className="page-wrapper"
       >
         <div
-          style={{
-            maxWidth: "1200px",
-            margin: "0 auto",
-            backgroundColor: "#cfe3ff",
-            borderRadius: "24px",
-            padding: "3rem",
-          }}
+          // style={{
+          //   maxWidth: "1200px",
+          //   margin: "0 auto",
+          //   backgroundColor: "#cfe3ff",
+          //   borderRadius: "24px",
+          //   padding: "3rem",
+          // }}
+          className="page-container"
         >
           <h1
             style={{
               textAlign: "center",
-              color: "#000000",
               fontSize: "3rem",
               marginBottom: "3rem",
             }}
@@ -80,7 +81,7 @@ const DevelopersPage = () => {
             ))}
           </div>
         </div>
-      </div>
+      </main>
 
       <Footer />
     </div>
