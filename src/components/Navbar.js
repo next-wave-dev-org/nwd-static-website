@@ -3,6 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 import NWDLogo from "../images/NextWaveDevLogo/NextWaveDev_FINAL_SMALL.jpg";
 import { WhiteSpacing } from "./microComponents/navbar/whiteSpacing";
 import { Item } from "./microComponents/navbar/item";
+import ThemeToggle from "./ThemeToggle";
 
 const Navbar = () => {
     const location = useLocation();
@@ -69,6 +70,9 @@ const Navbar = () => {
                         style={{ width: "4rem", height: "4rem" }}
                     />
                 </Link>
+
+                {/* Desktop Theme Toggle */}
+                {!isMobile && <ThemeToggle />}
 
                 {/* Desktop Sign In Button */}
                 {!isMobile && (
@@ -321,6 +325,9 @@ const Navbar = () => {
 
                 <WhiteSpacing />
                 <Item name="Donate" onClick={closeMenus} />
+
+                {/* Mobile Theme Toggle */}
+                {isMobile && <ThemeToggle />}
 
                 {/* Mobile Sign In Button */}
                 {isMobile && (
