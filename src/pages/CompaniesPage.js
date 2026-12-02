@@ -105,7 +105,7 @@ function CompaniesPage() {
               Secure Your Future Talent Pipeline
             </h1>
 
-            <div style={sectionCardStyle}>
+            <div className="companies-section-card">
               <p
                 style={{
                   maxWidth: "800px",
@@ -134,7 +134,7 @@ function CompaniesPage() {
 
             {/* Momentum */}
 
-            <div style={sectionCardStyle}>
+            <div className="companies-section-card">
               <h2
                 style={{
                   marginTop: 0,
@@ -163,7 +163,7 @@ function CompaniesPage() {
 
             {/* Next Wave Advantage */}
 
-            <div style={sectionCardStyle}>
+            <div className="companies-section-card">
               <h2
                 style={{
                   marginTop: 0,
@@ -185,14 +185,7 @@ function CompaniesPage() {
                 broader job market.
               </p>
 
-              <div
-                style={{
-                  display: "grid",
-                  gridTemplateColumns:
-                    "repeat(auto-fit, minmax(280px, 1fr))",
-                  gap: "30px",
-                }}
-              >
+              <div className="companies-feature-grid">
                  {[
                   {
                     title: "Project Acceleration",
@@ -223,7 +216,7 @@ function CompaniesPage() {
                 ].map(({ title, description, items }) => (
                   <div
                     key={title}
-                    style={featureCardStyle}
+                    className="companies-feature-card"
                   >
                     <h3
                       style={{
@@ -271,7 +264,7 @@ function CompaniesPage() {
 
             {/* Partnership */}
 
-            <div style={sectionCardStyle}>
+            <div className="companies-section-card">
               <h2
                 style={{
                   marginTop: 0,
@@ -294,14 +287,7 @@ function CompaniesPage() {
                 talent pipeline.
               </p>
 
-              <div
-          style={{
-            display: "grid",
-            gridTemplateColumns:
-              "repeat(auto-fit, minmax(260px, 1fr))",
-            gap: "30px",
-          }}
-        > 
+              <div className="companies-feature-grid"> 
                               {[
                   {
                     step: "1. Definition",
@@ -334,7 +320,7 @@ function CompaniesPage() {
                 ].map(({ step, ourRole, yourRole }) => (
                   <div
                     key={step}
-                    style={featureCardStyle}
+                    className="companies-feature-card"
                   >
                     <h3
                       style={{
@@ -371,8 +357,8 @@ function CompaniesPage() {
             {/* Final CTA */}
 
             <div
+              className="companies-section-card"
               style={{
-                ...sectionCardStyle,
                 textAlign: "center",
               }}
             >
@@ -417,24 +403,6 @@ function CompaniesPage() {
     </>
   );
 }            
-const sectionCardStyle = {
-  backgroundColor: "var(--content-bg)",
-  borderRadius: "20px",
-  padding: "2.25rem",
-  marginBottom: "2.5rem",
-  boxShadow: "0 8px 24px rgba(0, 0, 0, 0.08)",
-  border: "1px solid rgba(255,255,255,0.45)",
-  backdropFilter: "blur(6px)",
-};
 
-const featureCardStyle = {
-  backgroundColor: "var(--feature-card-bg)",
-  borderRadius: "20px",
-  padding: "2rem",
-  boxShadow: "0 8px 24px rgba(0, 0, 0, 0.08)",
-  border: "1px solid rgba(255,255,255,0.45)",
-  transition: "transform .2s ease, box-shadow .2s ease",
-  height: "100%",
-};
 
 export default CompaniesPage;
