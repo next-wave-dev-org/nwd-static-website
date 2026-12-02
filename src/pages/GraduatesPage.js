@@ -6,6 +6,7 @@ import { Helmet } from "react-helmet";
 import TestimonialsSection from "../components/TestimonialsSection";
 import Button from "../components/Button";
 import "./Graduates.css";
+import "./CompaniesPage.css";
 import { Mail } from "lucide-react";
 
 function GraduatesPage() {
@@ -32,7 +33,7 @@ function GraduatesPage() {
             Launch Your Career with The Next Wave Dev
           </h1>
 
-          <div style={sectionCardStyle}>
+          <div className="companies-section-card">
             <h2 style={{
                 marginTop: 0,
                 marginBottom: "1.5rem",
@@ -56,7 +57,7 @@ function GraduatesPage() {
             </p>
           </div>
 
-          <div style={sectionCardStyle}>
+          <div className="companies-section-card">
             <h2 style={{
                   marginTop: 0,
                   marginBottom: "1.5rem",
@@ -71,13 +72,13 @@ function GraduatesPage() {
               development environments.
             </p>
 
-            <div
-              style={{
-                display: "grid",
-                gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
-                gap: "30px",
-                marginTop: "2rem",
-              }}
+             <div className="companies-feature-grid"
+              // style={{
+              //   display: "grid",
+              //   gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
+              //   gap: "30px",
+              //   marginTop: "2rem",
+              // }}
             >
               {[
                 {
@@ -101,7 +102,7 @@ function GraduatesPage() {
                     "Learn to use modern tools (like Git, Jira, Agile methodologies) and work within a professional team structure.",
                 },
               ].map(({ feature, benefit }) => (
-                <div key={feature} style={featureCardStyle}>
+                <div key={feature} className="companies-feature-card">
                   <h3
                     style={{
                       margin: "0 0 12px",
@@ -126,8 +127,8 @@ function GraduatesPage() {
           </div>
 
           <div
+          className="companies-section-card"
             style={{
-              ...sectionCardStyle,
               textAlign: "center",
             }}
 >
@@ -181,7 +182,7 @@ function GraduatesPage() {
             </ul>
           </div>
 
-          <div style={sectionCardStyle}>
+          <div className="companies-section-card">
             <h2 style={{
                   marginTop: 0,
                   marginBottom: "1.5rem",
@@ -217,7 +218,7 @@ function GraduatesPage() {
             </ol>
           </div>
 
-          <div style={sectionCardStyle}>
+          <div className="companies-section-card">
             <h2 style={{
                   marginTop: 0,
                   marginBottom: "1.5rem",
@@ -252,23 +253,6 @@ fontSize: "1.2rem",
 lineHeight: "1.5",
 };
 
-const sectionCardStyle = {
-  backgroundColor: "var(--content-bg)",
-  borderRadius: "20px",
-  padding: "2.25rem",
-  marginBottom: "2.5rem",
-  boxShadow: "0 8px 24px rgba(0, 0, 0, 0.08)",
-  border: "1px solid rgba(255,255,255,0.45)",
-  backdropFilter: "blur(6px)",
-};
 
-const featureCardStyle = {
-  backgroundColor: "var(--content-bg)",
-  borderRadius: "20px",
-  padding: "2rem",
-  boxShadow: "0 8px 24px rgba(0, 0, 0, 0.08)",
-  border: "1px solid rgba(255,255,255,0.45)",
-  transition: "transform .2s ease, box-shadow .2s ease",
-};
 
 export default GraduatesPage;
