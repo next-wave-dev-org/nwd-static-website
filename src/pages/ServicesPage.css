@@ -45,7 +45,7 @@
 
 .services-page__hero p {
   max-width: 800px;
-  margin: 0 auto 2rem auto;
+  margin: 0 auto 3rem auto;
   font-size: 1.15rem;
   line-height: 1.8;
 }
@@ -53,6 +53,12 @@
 /* Shared Section Spacing */
 .services-page__section {
   margin-bottom: 4rem;
+}
+
+.services-page__hero a.btn, 
+.services-cta-card a.btn {
+  display: inline-block;
+  margin-top: 1.5rem;
 }
 
 
@@ -144,6 +150,11 @@
 
 .services-feature-card ul {
   padding-left: 1.2rem;
+  margin-bottom: 0;
+}
+
+.services-feature-card ul li {
+  margin-bottom: 12px;
 }
 
 .services-feature-card li:last-child {
