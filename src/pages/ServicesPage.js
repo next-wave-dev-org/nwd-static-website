@@ -1,9 +1,11 @@
+
 import React from "react";
 import { Helmet } from "react-helmet";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import Button from "../components/Button";
 import { pageMetadata, BASE_URL } from "../utils/metadataConfig";
+import "./ServicesPage.css";
 import {
   FaLaptopCode,
   FaServer,
@@ -11,7 +13,7 @@ import {
   FaBrain,
   FaCloud,
   FaMobileAlt,
-  FaRocket
+  FaRocket,
 } from "react-icons/fa";
 
 function ServicesPage() {
@@ -21,8 +23,8 @@ function ServicesPage() {
     <>
       <Navbar />
 
-      <div className="services-page-wrapper">
-        <div className="section-container services-page">
+      <main className="page-wrapper">
+        <div className="page-container">
           <Helmet>
             <title>{metadata.title}</title>
             <meta name="description" content={metadata.description} />
@@ -89,7 +91,7 @@ function ServicesPage() {
               From vision to deployment, our developers build scalable,
               high-performance solutions your business deserves.
             </p>
-
+            
             <Button to="/contact" variant="primary">
               Let’s Build Together
             </Button>
@@ -308,7 +310,7 @@ function ServicesPage() {
             </div>
           </section>
         </div>
-      </div>
+      </main>
 
       <Footer />
     </>

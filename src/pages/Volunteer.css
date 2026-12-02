@@ -1,0 +1,40 @@
+.page-container h1 {
+  margin-bottom: 30px;
+}
+
+.page-container h2 {
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.page-container p {
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+.page-content-section {
+  padding: 2rem;
+  margin-bottom: 2rem;
+  background-color: var(--content-bg);
+  border-left: 6px solid var(--page-accent);
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.08); 
+}
+
+.volunteer-cta {
+  margin-top: 40px;
+}
+
+.volunteer-cta h2 {
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .page-container {
+    padding: 40px 20px;
+  }
+
+  .page-content-section {
+    padding: 25px 20px;
+  }
+}

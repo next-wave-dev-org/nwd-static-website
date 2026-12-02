@@ -1,0 +1,8 @@
+/* DEVELOPERS GRID */
+.developers-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 0px;
+}
