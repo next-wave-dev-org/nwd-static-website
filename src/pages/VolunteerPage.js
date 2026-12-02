@@ -10,7 +10,8 @@ const VolunteerPage = () => {
     <>
       <Navbar />
 
-      <main className="volunteer-container page-container">
+      <main className="page-wrapper">
+        <div className="page-container">
         <h1>Volunteer With Next Wave Dev</h1>
 
         <section className="page-content-section">
@@ -44,6 +45,7 @@ const VolunteerPage = () => {
             Apply Now
           </Button>
         </section>
+        </div>
       </main>
 
       <Footer />
