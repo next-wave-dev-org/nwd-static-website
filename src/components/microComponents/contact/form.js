@@ -162,8 +162,8 @@ export function FormComponent() {
             </div>
           </div>
         </div>
-
-        <button type="submit" disabled={submitting || isOverLimit}>
+        
+        <button className="btn btn-submit" type="submit" disabled={submitting || isOverLimit}>
           {submitting ? "Submitting..." : "Submit"}
         </button>
 
