@@ -1,6 +1,5 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import Button from "../../../components/Button";
 
 export function FormComponent() {
   const navigate = useNavigate();
@@ -164,11 +163,7 @@ export function FormComponent() {
           </div>
         </div>
         
-        {/* <Button type="submit" disabled={submitting || isOverLimit}>
-          {submitting ? "Submitting..." : "Submit"}
-        </Button> */}
-
-        <button type="submit" disabled={submitting || isOverLimit}>
+        <button className="btn btn-submit" type="submit" disabled={submitting || isOverLimit}>
           {submitting ? "Submitting..." : "Submit"}
         </button>
 

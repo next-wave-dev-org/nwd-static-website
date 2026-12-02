@@ -38,25 +38,8 @@ function Contact() {
         <meta name="author" content="Next Wave Dev" />
       </Helmet>
       <Navbar />
-      {/* <div
-          style={{
-            minHeight: "calc(100vh - 95px)",
-            backgroundColor: "#bbd7fa",
-            paddingTop: "2rem",
-            paddingBottom: "2rem",
-          }}
-        > */}
+
         <main className="page-wrapper">
-          {/* <div
-            style={{
-              backgroundColor: "#cfe3ff",
-              borderRadius: "24px",
-              maxWidth: "1200px",
-              margin: "2rem auto",
-              padding: "3rem",
-              minHeight: "600px",
-            }}
-          > */}
           <div className="page-container">
           <div
             style={{
