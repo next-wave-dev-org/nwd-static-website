@@ -1,32 +1,23 @@
+
 import React from "react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import { Helmet } from "react-helmet";
 import TestimonialsSection from "../components/TestimonialsSection";
 import Button from "../components/Button";
+import "./Graduates.css";
+import "./CompaniesPage.css";
+import { Mail } from "lucide-react";
 
 function GraduatesPage() {
   return (
     <>
       <Navbar />
 
-      <div
-        style={{
-            backgroundColor: "#bbd7fa",
-            width: "100%",
-            minHeight: "100vh",
-            padding: "2rem 0",
-        }}
-      >
-        <div
-          style={{
-            maxWidth: "1200px",
-            margin: "0 auto",
-            backgroundColor: "#cfe3ff",
-            borderRadius: "24px",
-            padding: "clamp(2rem, 4vw, 3rem) clamp(1rem, 4vw, 2rem) 5rem",
-          }}
-        >
+      <main
+        className="page-wrapper">
+         <div className="page-container graduates-page">
+
           <Helmet>
             <title>Graduates - Next Wave Dev</title>
           </Helmet>
@@ -36,18 +27,17 @@ function GraduatesPage() {
               textAlign: "center",
               fontSize: "3rem",
               lineHeight: "1.15",
-              marginBottom: "2rem",
-              color: "var(--primary-black)",
+              marginBottom: "2rem"
             }}
 >
             Launch Your Career with The Next Wave Dev
           </h1>
 
-          <div style={sectionCardStyle}>
+          <div className="companies-section-card">
             <h2 style={{
                 marginTop: 0,
                 marginBottom: "1.5rem",
-                color: "var(--primary-blue)",
+                color: "var(--page-accent)",
               }}>
               Welcome, Future Tech Leader!
             </h2>
@@ -67,11 +57,11 @@ function GraduatesPage() {
             </p>
           </div>
 
-          <div style={sectionCardStyle}>
+          <div className="companies-section-card">
             <h2 style={{
                   marginTop: 0,
                   marginBottom: "1.5rem",
-                  color: "var(--primary-blue)",
+                  color: "var(--page-accent)",
                 }}>
               Why Join The Next Wave?
             </h2>
@@ -82,13 +72,13 @@ function GraduatesPage() {
               development environments.
             </p>
 
-            <div
-              style={{
-                display: "grid",
-                gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
-                gap: "30px",
-                marginTop: "2rem",
-              }}
+             <div className="companies-feature-grid"
+              // style={{
+              //   display: "grid",
+              //   gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
+              //   gap: "30px",
+              //   marginTop: "2rem",
+              // }}
             >
               {[
                 {
@@ -112,11 +102,11 @@ function GraduatesPage() {
                     "Learn to use modern tools (like Git, Jira, Agile methodologies) and work within a professional team structure.",
                 },
               ].map(({ feature, benefit }) => (
-                <div key={feature} style={featureCardStyle}>
+                <div key={feature} className="companies-feature-card">
                   <h3
                     style={{
                       margin: "0 0 12px",
-                      color: "var(--primary-blue)",
+                      color: "var(--page-accent)",
                       fontSize: "1.5rem",
                     }}
                   >
@@ -127,7 +117,6 @@ function GraduatesPage() {
                     style={{
                       margin: 0,
                       lineHeight: "1.7",
-                      color: "#444",
                     }}
                   >
                     {benefit}
@@ -138,15 +127,15 @@ function GraduatesPage() {
           </div>
 
           <div
+          className="companies-section-card"
             style={{
-              ...sectionCardStyle,
               textAlign: "center",
             }}
 >
             <h2 style={{
                   marginTop: 0,
                   marginBottom: "1.5rem",
-                  color: "var(--primary-blue)",
+                  color: "var(--page-accent)",
                 }}>
               What You Will Gain
             </h2>
@@ -193,11 +182,11 @@ function GraduatesPage() {
             </ul>
           </div>
 
-          <div style={sectionCardStyle}>
+          <div className="companies-section-card">
             <h2 style={{
                   marginTop: 0,
                   marginBottom: "1.5rem",
-                  color: "var(--primary-blue)",
+                  color: "var(--page-accent)",
                 }}>
               How It Works (3 Simple Steps)
             </h2>
@@ -206,7 +195,6 @@ function GraduatesPage() {
               style={{
                 fontSize: "1.2rem",
                 lineHeight: "1.9",
-                color: "#333",
                 paddingLeft: "1.25rem",
                 marginBottom: 0,
               }}
@@ -230,11 +218,11 @@ function GraduatesPage() {
             </ol>
           </div>
 
-          <div style={sectionCardStyle}>
+          <div className="companies-section-card">
             <h2 style={{
                   marginTop: 0,
                   marginBottom: "1.5rem",
-                  color: "var(--primary-blue)",
+                  color: "var(--page-accent)",
                 }}>
               Ready to Stop Applying and Start Doing?
             </h2>
@@ -244,9 +232,10 @@ function GraduatesPage() {
             </Button>
           </div>
         </div>
-      </div>
+      </main>
 
       <TestimonialsSection type="graduates" />
+
       <Footer />
     </>
   );
@@ -264,23 +253,6 @@ fontSize: "1.2rem",
 lineHeight: "1.5",
 };
 
-const sectionCardStyle = {
-  backgroundColor: "#e8f2ff",
-  borderRadius: "20px",
-  padding: "2.25rem",
-  marginBottom: "2.5rem",
-  boxShadow: "0 8px 24px rgba(0, 0, 0, 0.08)",
-  border: "1px solid rgba(255,255,255,0.45)",
-  backdropFilter: "blur(6px)",
-};
 
-const featureCardStyle = {
-  backgroundColor: "#e8f2ff",
-  borderRadius: "20px",
-  padding: "2rem",
-  boxShadow: "0 8px 24px rgba(0, 0, 0, 0.08)",
-  border: "1px solid rgba(255,255,255,0.45)",
-  transition: "transform .2s ease, box-shadow .2s ease",
-};
 
 export default GraduatesPage;

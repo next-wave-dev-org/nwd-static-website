@@ -1,3 +1,4 @@
+
 import React from "react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
@@ -6,6 +7,7 @@ import Section from "../components/Section";
 import TestimonialsSection from "../components/TestimonialsSection";
 import Button from "../components/Button";
 import { pageMetadata, BASE_URL } from "../utils/metadataConfig";
+import "./CompaniesPage.css";
 
 function CompaniesPage() {
   const metadata = pageMetadata.companies;
@@ -14,8 +16,8 @@ function CompaniesPage() {
     <>
       <Navbar />
 
-<div className="services-page-wrapper">
-  <div className="section-container services-page">
+<main className="page-wrapper">
+  <div className="page-container">
             <Helmet>
               {/* Primary Meta Tags */}
               <title>{metadata.title}</title>
@@ -98,13 +100,12 @@ function CompaniesPage() {
                 fontSize: "3rem",
                 lineHeight: "1.15",
                 marginBottom: "2rem",
-                color: "var(--primary-black)",
               }}
             >
               Secure Your Future Talent Pipeline
             </h1>
 
-            <div style={sectionCardStyle}>
+            <div className="companies-section-card">
               <p
                 style={{
                   maxWidth: "800px",
@@ -133,12 +134,12 @@ function CompaniesPage() {
 
             {/* Momentum */}
 
-            <div style={sectionCardStyle}>
+            <div className="companies-section-card">
               <h2
                 style={{
                   marginTop: 0,
                   marginBottom: "1.5rem",
-                  color: "var(--primary-blue)",
+                  color: "var(--page-accent)",
                 }}
               >
                 Get Project Momentum & Identify Future Hires
@@ -162,12 +163,12 @@ function CompaniesPage() {
 
             {/* Next Wave Advantage */}
 
-            <div style={sectionCardStyle}>
+            <div className="companies-section-card">
               <h2
                 style={{
                   marginTop: 0,
                   marginBottom: "1.5rem",
-                  color: "var(--primary-blue)",
+                  color: "var(--page-accent)",
                 }}
               >
                 The Next Wave Advantage
@@ -184,14 +185,7 @@ function CompaniesPage() {
                 broader job market.
               </p>
 
-              <div
-                style={{
-                  display: "grid",
-                  gridTemplateColumns:
-                    "repeat(auto-fit, minmax(280px, 1fr))",
-                  gap: "30px",
-                }}
-              >
+              <div className="companies-feature-grid">
                  {[
                   {
                     title: "Project Acceleration",
@@ -222,12 +216,12 @@ function CompaniesPage() {
                 ].map(({ title, description, items }) => (
                   <div
                     key={title}
-                    style={featureCardStyle}
+                    className="companies-feature-card"
                   >
                     <h3
                       style={{
                         margin: "0 0 12px",
-                        color: "var(--primary-blue)",
+                        color: "var(--page-accent)",
                         fontSize: "1.5rem",
                       }}
                     >
@@ -238,7 +232,6 @@ function CompaniesPage() {
                       style={{
                         marginBottom: items ? "20px" : 0,
                         lineHeight: "1.7",
-                        color: "#444",
                       }}
                     >
                       {description}
@@ -271,12 +264,12 @@ function CompaniesPage() {
 
             {/* Partnership */}
 
-            <div style={sectionCardStyle}>
+            <div className="companies-section-card">
               <h2
                 style={{
                   marginTop: 0,
                   marginBottom: "1.5rem",
-                  color: "var(--primary-blue)",
+                  color: "var(--page-accent)",
                 }}
               >
                 A Simple, Structured Partnership
@@ -294,14 +287,7 @@ function CompaniesPage() {
                 talent pipeline.
               </p>
 
-              <div
-          style={{
-            display: "grid",
-            gridTemplateColumns:
-              "repeat(auto-fit, minmax(260px, 1fr))",
-            gap: "30px",
-          }}
-        > 
+              <div className="companies-feature-grid"> 
                               {[
                   {
                     step: "1. Definition",
@@ -334,12 +320,12 @@ function CompaniesPage() {
                 ].map(({ step, ourRole, yourRole }) => (
                   <div
                     key={step}
-                    style={featureCardStyle}
+                    className="companies-feature-card"
                   >
                     <h3
                       style={{
                         margin: "0 0 12px",
-                        color: "var(--primary-blue)",
+                        color: "var(--page-accent)",
                         fontSize: "1.5rem",
                       }}
                     >
@@ -371,8 +357,8 @@ function CompaniesPage() {
             {/* Final CTA */}
 
             <div
+              className="companies-section-card"
               style={{
-                ...sectionCardStyle,
                 textAlign: "center",
               }}
             >
@@ -380,7 +366,7 @@ function CompaniesPage() {
                 style={{
                   marginTop: 0,
                   marginBottom: "1.5rem",
-                  color: "var(--primary-blue)",
+                  color: "var(--page-accent)",
                 }}
               >
                 Invest in Development, Not Just Hiring
@@ -411,30 +397,12 @@ function CompaniesPage() {
           </div>
 
         <TestimonialsSection type="companies" />
-      </div>
+      </main>
 
       <Footer />
     </>
   );
 }            
-const sectionCardStyle = {
-  backgroundColor: "#e8f2ff",
-  borderRadius: "20px",
-  padding: "2.25rem",
-  marginBottom: "2.5rem",
-  boxShadow: "0 8px 24px rgba(0, 0, 0, 0.08)",
-  border: "1px solid rgba(255,255,255,0.45)",
-  backdropFilter: "blur(6px)",
-};
 
-const featureCardStyle = {
-  backgroundColor: "#e8f2ff",
-  borderRadius: "20px",
-  padding: "2rem",
-  boxShadow: "0 8px 24px rgba(0, 0, 0, 0.08)",
-  border: "1px solid rgba(255,255,255,0.45)",
-  transition: "transform .2s ease, box-shadow .2s ease",
-  height: "100%",
-};
 
 export default CompaniesPage;
